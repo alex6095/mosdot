@@ -1,0 +1,18 @@
+\begin{table}[h]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{@{}l*{6}{>{\centering\arraybackslash}X}@{}}
+\toprule
+Method & $H,\,b{=}5$ & $H,\,b{=}10$ & $H,\,b{=}20$ & KNN $k{=}10$ & KNN $k{=}20$ & KNN $k{=}50$ \\
+\midrule
+Flow & 0.109\,{\scriptsize$\pm$0.061} & 0.021\,{\scriptsize$\pm$0.024} & 0.005\,{\scriptsize$\pm$0.006} & 0.000\,{\scriptsize$\pm$0.000} & 0.001\,{\scriptsize$\pm$0.000} & 0.001\,{\scriptsize$\pm$0.001} \\
+IMLE & 0.360\,{\scriptsize$\pm$0.101} & 0.319\,{\scriptsize$\pm$0.109} & 0.291\,{\scriptsize$\pm$0.106} & 0.134\,{\scriptsize$\pm$0.051} & 0.135\,{\scriptsize$\pm$0.051} & 0.137\,{\scriptsize$\pm$0.051} \\
+Drift & 0.690\,{\scriptsize$\pm$0.240} & 0.666\,{\scriptsize$\pm$0.252} & 0.634\,{\scriptsize$\pm$0.252} & 0.314\,{\scriptsize$\pm$0.134} & 0.315\,{\scriptsize$\pm$0.134} & 0.316\,{\scriptsize$\pm$0.133} \\
+\textbf{MoSDOT} & 0.181\,{\scriptsize$\pm$0.015} & 0.064\,{\scriptsize$\pm$0.024} & 0.032\,{\scriptsize$\pm$0.010} & 0.008\,{\scriptsize$\pm$0.003} & 0.011\,{\scriptsize$\pm$0.003} & 0.019\,{\scriptsize$\pm$0.003} \\
+\bottomrule
+\end{tabularx}
+\caption{Route-locality sensitivity (per-seed, 12 points per method: 4\,seeds\,$\times$\,3\,agents, mean\,$\pm$\,std). The relative ranking is preserved across all bin counts and neighbourhood sizes.}
+\label{tab:metric_sensitivity_perseed}
+\end{table}

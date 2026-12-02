@@ -1,0 +1,16 @@
+{
+  "n_dataset": 50000,
+  "horizon": 5,
+  "noise_sigma": 0.02,
+  "reward_c": 10.0,
+  "speed_max": 0.5,
+  "steps": 40000,
+  "batch_size": 64,
+  "alpha": 46.0,
+  "critic_bootstrap_policy": "teacher",
+  "q_loss_weight": 0.0,
+  "flow_t0_weight": 0.0,
+  "sdot_cache": "methods/mosdot/sdot_cache/seed_{seed:03d}.npz",
+  "mosdot_batch_size": 512,
+  "mosdot_grad_max_norm": 5.0
+}

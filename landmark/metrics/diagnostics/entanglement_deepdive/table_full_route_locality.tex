@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\multirow{2}{*}{Method} & \multicolumn{4}{c}{\textit{Sample-level (12 pts: 4 seeds $\times$ 3 agents)}} & \multicolumn{2}{c}{\textit{MLP-level}} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}
+ & $H(m_i\mid z_i\,\text{cell})$ & Mix rate & KNN flip & AUC excess & Jac.\ ratio & CF flip \\
+ & \multicolumn{4}{c}{\scriptsize(lower is better)} & \multicolumn{2}{c}{\scriptsize(lower is better)} \\
+\midrule
+Flow & 0.019\,{\scriptsize$\pm$0.024} & 0.006\,{\scriptsize$\pm$0.010} & 0.001\,{\scriptsize$\pm$0.000} & 0.020\,{\scriptsize$\pm$0.008} & 0.066\,{\scriptsize$\pm$0.005} & 0.000\,{\scriptsize$\pm$0.000} \\
+IMLE & 0.319\,{\scriptsize$\pm$0.109} & 0.098\,{\scriptsize$\pm$0.036} & 0.135\,{\scriptsize$\pm$0.051} & 0.105\,{\scriptsize$\pm$0.042} & 0.292\,{\scriptsize$\pm$0.055} & 0.129\,{\scriptsize$\pm$0.050} \\
+Drift & 0.666\,{\scriptsize$\pm$0.252} & 0.244\,{\scriptsize$\pm$0.117} & 0.315\,{\scriptsize$\pm$0.134} & 0.290\,{\scriptsize$\pm$0.123} & 0.772\,{\scriptsize$\pm$0.148} & 0.307\,{\scriptsize$\pm$0.128} \\
+\textbf{MoSDOT} & 0.064\,{\scriptsize$\pm$0.024} & 0.020\,{\scriptsize$\pm$0.010} & 0.011\,{\scriptsize$\pm$0.003} & 0.012\,{\scriptsize$\pm$0.003} & 0.046\,{\scriptsize$\pm$0.015} & 0.002\,{\scriptsize$\pm$0.002} \\
+\bottomrule
+\end{tabular}
+\caption{Full route-locality diagnostics. Sample-level metrics: 12 points per method (4\,seeds\,$\times$\,3\,agents). $H$: own-noise cell entropy (bins\,=\,10); Mix: own-cell mix rate; KNN flip: $k=20$; AUC excess: max off-diagonal LDA AUC minus 0.5. MLP-level metrics: Jac.\ ratio has 4 points (4\,seeds, agent-averaged); CF flip has 12 points (4\,seeds\,$\times$\,3\,agents). All values mean\,$\pm$\,std.}
+\label{tab:full_route_locality}
+\end{table}

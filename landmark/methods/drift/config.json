@@ -1,0 +1,18 @@
+{
+  "n_dataset": 50000,
+  "horizon": 5,
+  "noise_sigma": 0.02,
+  "reward_c": 10.0,
+  "speed_max": 0.5,
+  "steps": 40000,
+  "batch_size": 64,
+  "alpha": 3.0,
+  "critic_bootstrap_policy": "student",
+  "q_loss_weight": 0.0,
+  "drift_weight": 1.0,
+  "drift_G": 16,
+  "drift_R_list": [
+    1.0
+  ],
+  "drift_norm_mode": "xy_softmax"
+}
