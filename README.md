@@ -84,7 +84,7 @@ python3 scripts/verify_content.py \
 
 The webpage shows the confirmed authors and NeurIPS 2026 acceptance. Paper links open the hosted PDF; the separate arXiv button points to <https://arxiv.org/abs/2610.10087> for the abstract, PDF, and version history. The hosted PDF uses the official `neurips_2026` style with `[main,final]` and omits the checklist for arXiv. Its text and word positions were checked against a local build of the current Overleaf-synced manuscript. It is not a direct download of the Overleaf server PDF and does not update automatically when Overleaf changes. `results.json` records the exact hosted PDF hash, not a hash of the arXiv-hosted PDF.
 
-The research-code URL and final proceedings URL have not been supplied. The code availability label remains “Coming soon”; the footer's “Page source” links to this branch of the repository. Add final proceedings identifiers when available.
+The Code button links to https://github.com/alex6095/mosdot (branch main). The final proceedings URL has not been supplied; the footer's “Page source” links to this branch of the repository. Add final proceedings identifiers when available.
 
 The GitHub Pages site serves the `gh-pages` branch; `main` holds the repository overview. Website changes become public after pushing to that branch and the Pages build completes; updates to the arXiv manuscript are managed separately on arXiv.
 
