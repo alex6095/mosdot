@@ -2,7 +2,7 @@
 
 # MoSDOT: Multi-Agent Coordination via Support-Preserving Distillation
 
-[Paper](https://arxiv.org/abs/2610.10087) | [Project Page](https://alex6095.github.io/mosdot/) | [Video](https://alex6095.github.io/mosdot/#video) | [Code](landmark/)
+[Paper](https://arxiv.org/abs/2610.10087) | [Project Page](https://alex6095.github.io/mosdot/) | [Video](https://alex6095.github.io/mosdot/#video) | [Code](#code)
 
 ![MoSDOT overview](https://alex6095.github.io/mosdot/assets/figures/teaser.gif)
 
@@ -12,8 +12,12 @@ Better coordination starts with a better teacher: align source noise with joint-
 
 ## Code
 
-[`landmark/`](landmark/) holds the code, samples and checkpoints of the landmark experiments
-(Tables 7 and 8). See its README for setup and commands.
+| Folder | Contents |
+|---|---|
+| [`landmark/`](landmark/) | code, samples and checkpoints of the landmark experiments (Tables 7 and 8) |
+| [`xor/`](xor/) | code and samples of the XOR diagnostic (Fig. 5) |
+
+See the README in each folder for setup and commands.
 
 ## Citation
 
