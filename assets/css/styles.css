@@ -240,6 +240,10 @@ h1 span {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+.btn svg.gh {
+  fill: currentColor;
+  stroke: none;
+}
 .btn.primary {
   background: var(--brand);
   color: #fff;
